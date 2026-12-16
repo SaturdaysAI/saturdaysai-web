@@ -11,7 +11,7 @@ description: >-
   la preparación, qué me sorprendió del examen y qué haría si volviera a
   empezarlo.
 author: Marc Pérez Reguero
-pubDate: 2026-12-10
+pubDate: 2026-12-18
 updatedDate: 2026-12-10
 draft: true
 legacyPath: /2026/12/10/ccdv-f-review
@@ -43,14 +43,12 @@ imageAlt: >-
 
 **Eso me ayudó a centrar el último repaso. Sabía explicar qué es MCP o para qué sirve un hook, pero la pregunta que faltaba era otra. Si tengo un problema específico, ¿cómo sé cuál de esas herramientas me va a servir?**
 
-#   
 **¿Quién puede obtener la certificación?**
 
 **Claude Certified Developer – Foundations (CCDV-F) es la certificación de Anthropic para desarrolladores que quieren integrar Claude en aplicaciones, crear agentes o montar flujos de trabajo. Si ya sabes programar y quieres ver qué pasa entre probar un prompt en un chat y ponerlo en una aplicación, el curso te ofrece varias pruebas prácticas. [Guía oficial del examen de Anthropic.](https://cc.sj-cdn.net/instructor/6nizmqk8tpzpfjvt6qmmav7rh/public/1794946771/Claude_Certified_Developer_-_Foundations_Exam_Guide_Updated_Dec_7.pdf)**
 
 **Tuve un mes para prepararme. Revisé el temario y calculé cuánto tiempo necesitaría. La plataforma estima que cada módulo comporta una hora de media. Eso parecía fácil de organizar. Pero al hacer los ejercicios de los primeros cursos, vi que esa hora dependía mucho de cuánto quisieras probar. Los módulos de implementación, que al principio pensaba que serían los más difíciles, resultaron más sencillos.**
 
-#   
 **Los diez módulos, uno a uno**
 
 ## **Core Courses**
@@ -97,21 +95,18 @@ imageAlt: >-
 
 **Si quieres probar el formateador en tu proyecto, la [guía de hooks de Claude Code](https://code.claude.com/docs/en/hooks-guide) te muestra cómo enlazar una acción a un evento.**
 
-###   
 **Introduction to Model Context Protocol**
 
 **MCP (Model Context Protocol) es un protocolo que conecta aplicaciones de IA con herramientas y fuentes de datos. Por ejemplo, en pedidos, un servidor MCP puede consultar el estado de un envío. Este módulo fue para mí de los más interesantes. Hice una aplicación pequeña con [FastMCP](https://gofastmcp.com/docs/getting-started/welcome) para ver cómo se define una herramienta y qué ocurre con el resultado. No entendía bien cómo se conecta un modelo con una herramienta hasta que lo vi en marcha.**
 
 **M[ontar un servidor MCP que consulta el tiempo es una buena opción para una tarde](https://modelcontextprotocol.io/docs/develop/build-server). El tutorial empieza con la explicación de la herramienta y termina con la primera consulta.**
 
-###   
 **Introduction to agent skills**
 
 **Las skills sirven para guardar instrucciones que quieres usar varias veces y compartirlas con el equipo. Si cada semana preparáis un resumen de incidencias, por ejemplo, podéis anotar qué debe llevar, en qué orden y con qué formato. Si para escribir el resumen hay que recuperar las incidencias abiertas, una herramienta puede hacer esa consulta. Pensar en un ejemplo sencillo me ayudó a ver cuándo basta con guardar un procedimiento y cuándo también hace falta dar acceso a datos.**
 
 **Puedes comenzar con una tarea que haces cada semana y usar el [ejemplo para crear tu primera skill](https://code.claude.com/docs/en/skills#create-your-first-skill).**
 
-###   
 **Introduction to subagents**
 
 **Los subagentes sirven para repartir una tarea. Si tienes que revisar cómo se clasifican las consultas y también ver qué pruebas ya tiene el proyecto, puedes hacer ambas cosas a la vez. Si una revisión necesita lo que encuentra la otra, conviene hacerlas en orden. También es útil decirle a cada subagente qué resultado esperas. Si cada uno entrega el resultado como quiere, al final tú tienes que juntar todo.**
@@ -128,7 +123,6 @@ imageAlt: >-
 
 **Las preguntas de ejemplo de esa guía ayudan a entender cómo es el examen. Hay [simulacros hechos por otros,](https://preporato.com/certificates/claude-certified-developer-foundations) y puedes pedirle a Claude que te invente algún caso. Con cualquiera de ellos, después de elegir una respuesta, dedicaría un momento a explicar por qué la elegí. A veces aciertas una pregunta solo porque reconoces una palabra. Si después tienes que explicar la elección, se nota rápido si entendiste el problema.**
 
-#   
 **Qué me encontré el día del examen**
 
 **Me resultó más fácil de lo que había pensado el día anterior. Igual que en los vídeos que había visto, lo que más me sirvió fue detenerme a ver qué problema quería resolver cada pregunta. Varias respuestas parecían correctas si las leía por separado. Al volver al caso y fijarme en las condiciones, algunas podían ser descartabas rápido.**
@@ -137,7 +131,6 @@ imageAlt: >-
 
 **Cuando una pregunta se me atascaba, la marcaba y pasaba a la siguiente. Contestaba antes las que sabía bien y luego volvía a las demás. En mi caso realicé la versión anterior al 7 de Diciembre, la cual contiene 53 preguntas en lugar de 70. Las dos horas resultaron ser suficientes para responder todas las preguntas y repasar bien las respuestas. Para 70 preguntas sale a algo más de minuto y medio por pregunta de media. En un simulacro probaría a tomar ese tiempo como guía para todo el examen. Algunas preguntas se resuelven muy rápido y en otras, releer una frase puede cambiar la respuesta.**
 
-#   
 **Conclusiones**
 
 **Cuando empecé a preparar el examen, revisé el temario y calculé cuánto tiempo me llevaría repasarlo todo. Ahora veo que lo que más me ayudó fue dedicar tiempo a comprender los fundamentos junto con la aplicación de las herramientas aprendidas en casos reales. Los hooks me resultaron útiles al entender para qué acciones pueden ser útiles.  Entendí mucho mejor MCP después de crear esa aplicación pequeña y ver cómo llegaba el resultado de una consulta.**
@@ -146,4 +139,4 @@ imageAlt: >-
 
 **La certificación me pareció una buena introducción al desarrollo con agentes. Al ser tipo test, evalúa sobre todo si sabes interpretar un caso y elegir una solución en el tiempo disponible, y no mide si sabes demostrar cómo sintetizas una idea o la explicas con tus propias palabras.**
 
-**Veo este enfoque como sensato, yaq ue cada vez más la IA se encarga de la parte de implementación, mientras que mi criterio pasa a ser más importante para decidir qué hace cada agente y cómo configurar su entorno. Eso incluye darle acceso únicamente a las herramientas y recursos que necesita para su tarea.**
+**Veo este enfoque como sensato, ya que cada vez más la IA se encarga de la parte de implementación, mientras que mi criterio pasa a ser más importante para decidir qué hace cada agente y cómo configurar su entorno. Eso incluye darle acceso únicamente a las herramientas y recursos que necesita para su tarea.**
