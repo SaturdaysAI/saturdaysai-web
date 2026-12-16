@@ -13,7 +13,7 @@ description: >-
 author: Marc Pérez Reguero
 pubDate: 2026-12-18
 updatedDate: 2026-12-10
-draft: true
+draft: false
 legacyPath: /2026/12/10/ccdv-f-review
 category: Build with AI
 kind: article
