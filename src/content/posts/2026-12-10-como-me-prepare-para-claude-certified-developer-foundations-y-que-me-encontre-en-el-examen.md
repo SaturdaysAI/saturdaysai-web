@@ -1,5 +1,5 @@
 ---
-title: "Claude Certified Developer Foundations: Cómo obtuve el certificado "
+title: "Claude Certified Developer Foundations: cómo obtuve el certificado "
 description: >-
   La víspera del examen de **Claude Certified Developer Foundations**, acabé
   buscando vídeos de gente que ya lo había hecho. Llevaba un mes estudiando y
