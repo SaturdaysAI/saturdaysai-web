@@ -56,7 +56,7 @@ En este artículo explico cómo me preparé para el examen, qué aprendí durant
 
 La certificación está orientada a desarrolladores que quieren acreditar sus conocimientos y habilidades para crear aplicaciones y agentes de inteligencia artificial utilizando la API de Claude, Claude Code, herramientas personalizadas y servidores MCP.
 
-En mi caso, éstas fueron las características del examen y la preparación:  
+En mi caso, estas fueron las características del examen y la preparación:  
 
 |  |  |
 | ------------------------- | -------------------------------------------------------- |
