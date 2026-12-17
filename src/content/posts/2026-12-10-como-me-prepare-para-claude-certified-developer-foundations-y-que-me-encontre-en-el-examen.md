@@ -1,15 +1,12 @@
 ---
-title: >-
-  Cómo me preparé para Claude Certified Developer – Foundations y qué me
-  encontré en el examen
+title: "Claude Certified Developer Foundations: Cómo obtuve el certificado "
 description: >-
-  La víspera del examen de **Claude Certified Developer – Foundations**, acabé
+  La víspera del examen de **Claude Certified Developer Foundations**, acabé
   buscando vídeos de gente que ya lo había hecho. Llevaba un mes estudiando y
   sabía explicar qué era MCP o para qué servía un hook. Me quedaba una duda. Si
   me daban un problema concreto y varias soluciones que sonaban bien, ¿sabría
-  cuál elegir? De esa pregunta parte el artículo, donde cuento qué probé durante
-  la preparación, qué me sorprendió del examen y qué haría si volviera a
-  empezarlo.
+  cuál elegir? De esa pregunta parte el artículo, donde cuento cómo me preparé y
+  qué me encontré en el examen.
 author: Marc Pérez Reguero
 pubDate: 2026-12-18
 updatedDate: 2026-12-10
@@ -35,25 +32,123 @@ imageAlt: >-
   tarjetas ilustradas con los conceptos «MCP», «Tool», «Hooks» y «Skills», y una
   taza naranja. Al fondo se ven una planta y varios servidores.
 ---
-# **Cómo me preparé para Claude Certified Developer – Foundations y qué me encontré en el examen**
+# **Claude Certified Developer Foundations: Cómo obtuve el certificado**
 
 ![](/media/CCDV-F%20Review/ccdvf-portrait.png)
 
-**El día antes del examen busqué vídeos de personas que ya lo habían hecho. Quería saber qué tipo de preguntas salían, porque aunque había estudiado los materiales del curso, aún no tenía claro qué repasar. En varios vídeos decían lo mismo. Te plantean una situación, te dan varias opciones y tienes que elegir qué harías.**
+**El día antes del examen me puse a buscar vídeos en YouTube de gente que ya se había sacado el certificado. Quería ver qué tipo de preguntas saldrían y cómo abordarlas para obtener la certificación.** 
 
-**Eso me ayudó a centrar el último repaso. Sabía explicar qué es MCP o para qué sirve un hook, pero la pregunta que faltaba era otra. Si tengo un problema específico, ¿cómo sé cuál de esas herramientas me va a servir?**
+**Lo que me encontré al día siguiente coincidía con lo que había visto en los vídeos. Preguntas basadas en escenarios específicos en los que se plantea un problema concreto y en las que debes elegir la solución entre diferentes alternativas que, a simple vista, pueden parecer viables. La estrategia que utilicé fue escoger la respuesta correcta por eliminación en los casos menos claros y hacer una revisión al final por si era necesario rectificar. Al acabar, recibí el resultado.**
 
-**¿Quién puede obtener la certificación?**
+![](</media/CCDV-F Review/Informe de resultados con identificadores difuminados (1).png>)
 
-**Claude Certified Developer – Foundations (CCDV-F) es la certificación de Anthropic para desarrolladores que quieren integrar Claude en aplicaciones, crear agentes o montar flujos de trabajo. Si ya sabes programar y quieres ver qué pasa entre probar un prompt en un chat y ponerlo en una aplicación, el curso te ofrece varias pruebas prácticas. [Guía oficial del examen de Anthropic.](https://cc.sj-cdn.net/instructor/6nizmqk8tpzpfjvt6qmmav7rh/public/1794946771/Claude_Certified_Developer_-_Foundations_Exam_Guide_Updated_Dec_7.pdf)**
+**Después de dos semanas de preparación, obtuve la certificación Claude Certified Developer Foundations de Anthropic.**
 
-**Tuve un mes para prepararme. Revisé el temario y calculé cuánto tiempo necesitaría. La plataforma estima que cada módulo comporta una hora de media. Eso parecía fácil de organizar. Pero al hacer los ejercicios de los primeros cursos, vi que esa hora dependía mucho de cuánto quisieras probar. Los módulos de implementación, que al principio pensaba que serían los más difíciles, resultaron más sencillos.**
+![](/media/CCDV-F%20Review/Captura%20de%20pantalla%202026-12-17%20011557.png)
 
-**Los diez módulos, uno a uno**
+**En este artículo explico cómo me preparé para el examen, qué aprendí durante el proceso y qué recursos me resultaron útiles para obtener el certificado.**
+
+**¿En qué consiste la certificación?**
+
+**La certificación está orientada a desarrolladores que quieren acreditar sus habilidades para trabajar con Claude en el desarrollo de aplicaciones mediante el uso de sus herramientas y la integración de modelos de inteligencia artificial en soluciones de software.**
+
+**En mi caso éstas fueron las características del examen y la preparación:**  
+
+|  |  |
+| ------------------------- | ------------------------------------------------------------ |
+| **Certificación** | **Claude Certified Developer - Foundations** |
+| **Entidad** | **Anthropic** |
+| **Tiempo de preparación** | **2 semanas** |
+| **Módulos de formación** | **10** |
+| **Número de preguntas** | **53** |
+| **Duración del examen** | **2 horas** |
+| **Tipo de preguntas** | **Escenarios prácticos con respuestas de elección múltiple** |
+
+> *Los datos del examen corresponden a la versión que realicé, vigente hasta el 7 de diciembre de 2026.*
+
+## ¿Cómo me preparé para el examen?
+
+**El [curso](https://anthropic-partners.skilljar.com/path/claude-developer) de preparación consta de 10 módulos: 4 básicos (core) y 6 especializados (role courses). En los primeros, lo que me llevó más tiempo fue poner en práctica los conceptos teóricos realizando los ejercicios propuestos al final de cada módulo con Claude, para comprobar las diferentes capacidades y limitaciones de los modelos de inteligencia artificial. El resto son cursos más técnicos en los que aprendí a utilizar herramientas específicas como hooks, MCP, tools, skills y subagentes.**
+
+Los módulos de preparación són los siguientes:
+
+### Formación básica
+
+1. [**AI Capabilities and Limitations**](https://anthropic-partners.skilljar.com/path/claude-developer/ai-capabilities-and-limitations)
+2. [**AI Fluency for Builders**](https://anthropic-partners.skilljar.com/path/claude-developer/ai-fluency-for-builders)
+3. [**Claude Platform and Model Foundations**](https://anthropic-partners.skilljar.com/path/claude-developer/claude-platform-model-foundations)
+4. [**Choosing the right Claude model**](https://academy.claude.com/tutorials/choosing-the-right-claude-model)
+
+### Formación especializada
+
+1. [**Claude Platform 101**](https://anthropic-partners.skilljar.com/path/claude-developer/claude-platform-101)
+2. [**Claude Code 101**](https://anthropic-partners.skilljar.com/path/claude-developer/claude-code-101)
+3. [**Claude Code in action**](https://anthropic-partners.skilljar.com/path/claude-developer/claude-code-in-action)
+4. [**Introduction to Model Context Protocol**](https://anthropic-partners.skilljar.com/path/claude-developer/introduction-to-model-context-protocol)
+5. [**Introduction to agent skills**](https://anthropic-partners.skilljar.com/path/claude-developer/introduction-to-agent-skills)
+6. [**Introduction to subagents**](https://anthropic-partners.skilljar.com/path/claude-developer/introduction-to-subagents)
+
+## **¿Qué aprendí durante la preparación?**
+
+### Capacidades y limitaciones de la inteligencia artificial
+
+**En el primer módulo, los ejercicios son pequeños experimentos con la ayuda de Claude, como, por ejemplo, preguntarle qué tipo de fallos puede producir la inteligencia artificial generativa utilizando tareas personales como base de análisis:**
+
+![](/media/CCDV-F%20Review/Captura%20de%20pantalla%202026-12-16%20171307.png)
+
+**Los cursos básicos me ayudaron a madurar mi noción sobre la naturaleza indeterminista de los modelos de IA, así como a alinear los resultados con mi intención.**
+
+**Para ello es necesario saber comunicar lo que se necesita, evaluar críticamente los resultados, decidir qué tareas delegar y orientar el proceso hacia el objetivo deseado.**
+
+**Durante la preparación, no solo utilicé Claude, sino también ChatGPT para crear, a partir de especificaciones previemente meditadas, [ClinicNow](https://clinicnow-demo.loyalrhino4096.chatgpt.site), una aplicación en la que el personal médico registra los tiempos estimados de espera de su clínica para que los pacientes puedan consultarlos.**
+
+[![](/media/CCDV-F%20Review/Captura%20de%20pantalla%202026-12-17%20130232.png)](https://clinicnow-demo.loyalrhino4096.chatgpt.site/)
+
+### Elección del modelo y uso de Claude Code
+
+**Durante los siguientes módulos, repasé conceptos que ya conocía, como la predicción de tokens, la ventana de contexto o las alucinaciones.**
+
+**Asimismo, el curso me ayudó a entender qué modelo escoger según la complejidad de la tarea, teniendo en cuenta factores como el coste, la velocidad de respuesta y la capacidad de razonamiento.**
+
+También conocí los diferentes modos de permisos de Claude Code y cuándo utilizar cada uno de ellos, en función del grado de autonomía que queramos conceder al agente.
+
+### Creación de agentes y herramientas
+
+**Este pequeño programa ejecuta un agente que utiliza una herramienta para obtener información meteorológica.**
+
+![](/media/CCDV-F%20Review/Captura%20de%20pantalla%202026-12-17%20012925.png)
+
+Al recibir la pregunta "What should I wear in Austin today", el agente decide utilizar la herramienta para consultar la información meteorológica de Austin en la primera iteración. En la segunda, obtiene el resultado y genera una respuesta. 
+
+Con este sencillo ejemplo entendí cómo proporcionar a un modelo de lenguaje información que no tiene disponible inicialmente.
+
+### Tools, hooks, MCP, skills y subagentes
+
+Uno de los aspectos que me resultó más interesante de la formación fue entender cómo se relacionan las herramientas que tenemos a nuestra disposición y saber distinguir cuándo es conveniente utilizarlas o combinar su uso.
+
+| Herramienta | Utilidad |
+| -------------- | ------------------------------------------------------------------------------------------------------------------------------ |
+| **Tools** | Permiten al modelo llamar funciones para realizar acciones u obtener información. |
+| **Hooks** | Permiten ejecutar acciones o validaciones cuando se producen determinados eventos. |
+| **MCP** | Facilita la conexión de aplicaciones de IA con herramientas, recursos y fuentes de información mediante un protocolo estándar. |
+| **Skills** | Permiten encapsular instrucciones, conocimientos y recursos reutilizables para realizar tareas específicas. |
+| **Subagentes** | Permiten delegar tareas en agentes especializados que trabajan con su propio contexto. |
+
+Personalmente, encuentro especialmente interesante el uso de *hooks* para establecer determinados controles sobre el comportamiento de los agentes.
+
+Otro aspecto interesante fue conocer el funcionamiento del Model Context Protocol (MCP), tanto desde el punto de vista del cliente como del servidor, y entender el flujo de ejecución que se produce cuando un modelo solicita el uso de una herramienta.
+
+Esto permite distinguir qué decisiones toma el modelo, qué operaciones realiza la aplicación y dónde se ejecuta realmente cada una de ellas.
+
+![](/media/CCDV-F%20Review/Captura%20de%20pantalla%202026-12-17%20013131.png)
+
+### ¿Qué me llevo de la formación?
+
+**Además de los conocimientos técnicos, el valor real de la formación reside en entender que lo realmente importante es la capacidad crítica de juzgar si vale la pena aplicar inteligencia artificial en tu aplicación o si realmente no es necesario.**
+
+**Si una tarea se puede resolver mediante un comportamiento determinista, no es necesario integrar un modelo de inteligencia artificial.** 
 
 ## **Core Courses**
-
-![](/media/CCDV-F%20Review/Cuatro%20decisiones%20para%20trabajar%20con%20Claude.png)
 
 **Los cuatro Core Courses muestran cómo el modelo usa el contexto para generar una respuesta, qué tareas conviene delegarle al modelo y cuáles revisar, cómo preparar el entorno antes de escribir el prompt y qué modelo elegir según la tarea.**
 
@@ -74,8 +169,6 @@ imageAlt: >-
 **En este apartado se sugiere empezar con Sonnet y cambiar la elección según la tarea. Lo entendí mejor al pensar en clasificar muchos textos cortos. Puedes probar un modelo más sencillo con algunos ejemplos fáciles y otros que incluso a ti te resulten dudosos. Da las mismas instrucciones a ambos modelos y observa cuánto tardan, cuánto cuesta cada prueba y en qué fallan. Si las diferencias solo aparecen en casos que igual vas a revisar, ya tienes una base para decidir si te conviene pagar más por cada consulta.**
 
 ## **Role Courses**
-
-![](/media/CCDV-F%20Review/De%20la%20API%20a%20los%20subagentes.png)
 
 **Desde la primera llamada a la API hasta el trabajo en paralelo con subagentes. Los seis Role Courses muestran cómo usar Claude Code en un repositorio, automatizar comprobaciones con hooks, conectar herramientas y datos con MCP y compartir con el equipo los procedimientos que conviene repetir.**
 
@@ -116,8 +209,6 @@ imageAlt: >-
 **En los primeros módulos pasé más tiempo del que pensaba. Al final de las unidades hay ejercicios donde eliges una tarea tuya, pruebas lo que acabas de leer y apuntas qué pasa. A mí me gustó esa parte de poder comprobarlo. Si eliges algo complicado, el ejercicio puede llevarte mucho más tiempo que el módulo. Si eliges algo pequeño, es mucho más fácil ver qué ha cambiado entre un intento y otro.**
 
 **Si tuviera que preparar el examen en una semana y ya conociera Claude, haría un ejercicio corto y dejaría tiempo para practicar preguntas. Como tuve un mes, me sirvió dedicarle más tiempo a los primeros módulos. Más adelante, cuando llegué a los de implementación, noté que podía relacionar varias cosas que ya había visto por separado.**
-
-![](/media/CCDV-F%20Review/Repaso.png)
 
 **Antes de hacer simulacros, revisaría la guía oficial. La edición vigente desde el 7 de diciembre de 2026 incluye 70 preguntas de opción múltiple basadas en casos y dos horas de examen. Puntúan 60 y las otras 10 no se identifican. Si tienes poco tiempo para repasar, integración de aplicaciones (20 %), agentes y flujos de trabajo (17 %) e ingeniería de prompts y contexto (15 %) suman el 52 % del peso del examen. [Guía oficial del examen de Anthropic](https://cc.sj-cdn.net/instructor/6nizmqk8tpzpfjvt6qmmav7rh/public/1794946771/Claude_Certified_Developer_-_Foundations_Exam_Guide_Updated_Dec_7.pdf)**
 
