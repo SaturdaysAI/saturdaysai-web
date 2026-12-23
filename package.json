@@ -13,6 +13,7 @@
     "prebuild": "npm run assets",
     "dev": "astro dev --host 127.0.0.1",
     "build": "astro build && node scripts/localize-build.mjs",
+    "pretranslations:collect": "npm run validate:content && npm run assets",
     "translations:collect": "astro build && node scripts/collect-translations.mjs",
     "translations:translate": "node scripts/translate-catalog.mjs",
     "preview": "astro preview --host 127.0.0.1",

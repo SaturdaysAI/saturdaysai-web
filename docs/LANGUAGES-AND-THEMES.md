@@ -14,8 +14,8 @@ The archive began with automatic translations approved for the pilot, imported w
 
 When a new article or source wording is ready for translation:
 
-1. Keep the article as a draft while writing. Publish its source only when ready for the complete build.
-2. Run `npm run translations:collect` to compile source pages and collect new text.
+1. Keep the article as a draft in Pages CMS while writing. In a local checkout, set `draft: false` on the ready article. If scheduled for later, temporarily use today's UTC date locally so the collector can see it. Restore the scheduled date before committing.
+2. After `npm ci`, run `npm run translations:collect` to validate the content, prepare images and sharing cards, compile source pages and collect new text.
 3. Run `npm run translations:translate` to fill missing translations. This optional editorial helper sends only the site's public rendered text to Google's translation service. It saves each batch, respects rate-limit responses and can resume. It never runs in a visitor's browser or in deployment CI.
 4. Review important wording in Pages CMS or the JSON catalogs. Run `npm run verify` with the deployment environment variables.
 5. Commit the article and completed translations together. The build deliberately fails on missing translations, preventing a partially bilingual release. If source changes are saved through CMS first, the previous successful deployment remains online until the translation update passes.

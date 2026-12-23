@@ -104,9 +104,9 @@ content:
         label: Permanent URL path
         type: string
         required: true
-        description: 'Example: /2026/10/24/my-story/. Preserve this exactly for existing
-          articles. Use lowercase words separated by hyphens and a trailing
-          slash.'
+        description: 'Example: /2026/10/24/my-story/. Keep existing paths when
+          rescheduling. Start with / and use lowercase words separated by
+          hyphens. The site adds the final slash if omitted.'
       - name: category
         label: Topic
         type: select

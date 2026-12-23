@@ -9,22 +9,25 @@ export function isSafePath(path) {
     !path.includes('..')
   );
 }
+const reserved = new Set([
+  '/blog-y-noticias/',
+  '/online/',
+  '/cities/',
+  '/proyectos/',
+  '/contact/',
+  '/about/',
+  '/admin/',
+  '/explore/',
+  '/podcast/',
+]);
+export function isArticlePath(path) {
+  return isSafePath(path) && !reserved.has(path);
+}
 export function assertUniquePaths(entries) {
   const seen = new Set();
-  const reserved = new Set([
-    '/blog-y-noticias/',
-    '/online/',
-    '/cities/',
-    '/proyectos/',
-    '/contact/',
-    '/about/',
-    '/admin/',
-    '/explore/',
-    '/podcast/',
-  ]);
   for (const entry of entries) {
     const path = entry.data?.legacyPath || entry.legacyPath;
-    if (!isSafePath(path) || seen.has(path) || reserved.has(path))
+    if (!isArticlePath(path) || seen.has(path))
       throw new Error(`Invalid, reserved or duplicate article path: ${path}`);
     seen.add(path);
   }

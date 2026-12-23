@@ -44,7 +44,7 @@ The repository connection was tested on 24 October 2026 by creating and saving *
 4. Upload a cover image and write in the visual editor. Save while Draft is enabled to keep writing.
 5. After review, disable Draft and save. GitHub Actions validates and publishes the site.
 
-Keep existing permanent paths unchanged. Future dates are excluded until a build runs after that date; scheduled publishing is not enabled. Draft files are visible in the public GitHub repository, although excluded from the website. Keep confidential material elsewhere. This workflow does not enforce a second person's approval.
+Keep existing permanent paths unchanged when rescheduling. The build adds a missing trailing slash. GitHub Actions checks for scheduled posts daily at 00:17 UTC. New copy needs both translations before deployment. See the [publishing guide](docs/CMS-PUBLISHING.md). Draft files are visible in the public GitHub repository, although excluded from the website. Keep confidential material elsewhere. This workflow does not enforce a second person's approval.
 
 Other editable collections cover imported pages, the homepage, city profiles and learning paths. Imported city/section bodies are archived content; their presentation is controlled by shared templates. Use the existing city collection to update city profiles. Changing a page's `kind` can change whether its shared template renders it.
 

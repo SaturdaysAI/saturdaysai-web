@@ -4,6 +4,7 @@ import crypto from 'node:crypto';
 import sharp from 'sharp';
 import YAML from 'yaml';
 import { isPublished } from '../src/lib/content-rules.mjs';
+import * as schemas from '../src/lib/content-schemas.mjs';
 import { readCatalog, localizedText } from './lib/localization.mjs';
 import overrides from '../src/i18n/overrides.json' with { type: 'json' };
 const translations = await readCatalog();
@@ -131,8 +132,10 @@ for (const collection of ['posts', 'pages']) {
   for (const file of await fs.readdir(`src/content/${collection}`)) {
     if (!file.endsWith('.md')) continue;
     const text = await fs.readFile(`src/content/${collection}/${file}`, 'utf8');
-    const data = YAML.parse(text.match(/^---\r?\n([\s\S]*?)\r?\n---/)?.[1] || '');
-    if (!data || data.draft || (collection === 'posts' && !isPublished(data))) continue;
+    const data = schemas[collection].parse(
+      YAML.parse(text.match(/^---\r?\n([\s\S]*?)\r?\n---/)?.[1] || ''),
+    );
+    if (data.draft || (collection === 'posts' && !isPublished(data))) continue;
     if (data.legacyPath && data.title) {
       manifest[data.legacyPath] = await card({
         ...data,

@@ -201,12 +201,39 @@ const robots = await readFile(path.join(root, 'robots.txt'), 'utf8');
 const sitemap = cheerio.load(await readFile(path.join(root, 'sitemap-0.xml'), 'utf8'), {
   xmlMode: true,
 });
-sitemap('loc').each((_, loc) =>
-  assert.ok(
-    indexablePath(new URL(sitemap(loc).text()).pathname, base),
-    `Non-indexable URL in sitemap: ${sitemap(loc).text()}`,
-  ),
+const sitemapURLs = new Set(
+  sitemap('loc')
+    .map((_, loc) => sitemap(loc).text())
+    .get(),
 );
+for (const url of sitemapURLs)
+  assert.ok(indexablePath(new URL(url).pathname, base), `Non-indexable URL in sitemap: ${url}`);
+
+// The migration manifest covers only the WordPress archive. Check new CMS
+// articles too, using the published blog and feed in each language.
+for (const locale of ['', 'en/']) {
+  const blog = cheerio.load(await readFile(path.join(root, locale, 'blog-y-noticias/index.html')));
+  const links = new Set(
+    blog('[data-post] .post-title a')
+      .map((_, el) => new URL(blog(el).attr('href'), siteOrigin).href)
+      .get(),
+  );
+  const feed = locale
+    ? cheerio.load(await readFile(path.join(root, locale, 'feed.xml')), { xmlMode: true })
+    : rss;
+  const items = new Set(
+    feed('item > link')
+      .map((_, el) => feed(el).text())
+      .get(),
+  );
+  for (const url of items)
+    if (!links.has(url)) errors.push(`Missing blog entry for RSS article: ${url}`);
+  for (const url of links) {
+    if (!items.has(url)) errors.push(`Missing RSS article: ${url}`);
+    if (indexablePath(new URL(url).pathname, base) && !sitemapURLs.has(url))
+      errors.push(`Missing sitemap article: ${url}`);
+  }
+}
 if (process.env.PUBLIC_SITE_MODE !== 'production') assert.match(robots, /Disallow: \//);
 else {
   assert.match(robots, /User-agent: \*\nAllow: \/\n/);

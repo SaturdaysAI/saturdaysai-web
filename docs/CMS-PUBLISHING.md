@@ -10,6 +10,12 @@ Guardar un artículo en Pages CMS actualiza el repositorio. La web se actualiza 
 
 No repitas el artículo ni cambies su URL para intentar desbloquear un despliegue. Corrige el error de ese despliegue y conserva el enlace permanente.
 
+## URL permanente de un artículo
+
+Escribe una ruta local como `/2026/12/10/ccdv-f-review/`. Si omites la barra final, la web la añade al generar el artículo, el blog, las tarjetas para redes y los RSS. Conserva la ruta al cambiar la fecha de publicación.
+
+Antes de generar imágenes, `npm run validate:content` comprueba los campos con las mismas reglas que Astro, también en borradores y artículos programados. Si dos artículos usan la misma ruta con y sin barra final, el informe indica los dos archivos. Las rutas reservadas como `/blog-y-noticias/` no se pueden usar para un artículo.
+
 ## Incidencia del 10 de noviembre de 2026
 
 El artículo de finanzas personales tenía `draft: false` y fecha de publicación del 9 de noviembre, pero el último despliegue correcto era del día 4. Al no existir una ejecución programada, llegar a la fecha no actualizaba la web. El siguiente [despliegue, 42901307572](https://github.com/SaturdaysAI/saturdaysai-web/actions/runs/42901307572), falló porque **Last meaningful update** conservaba el 2 de noviembre, anterior a la nueva publicación.

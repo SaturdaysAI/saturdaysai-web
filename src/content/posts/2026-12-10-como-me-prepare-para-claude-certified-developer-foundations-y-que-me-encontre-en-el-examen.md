@@ -1,7 +1,7 @@
 ---
-title: "Claude Certified Developer Foundations: cómo obtuve el certificado "
+title: "Claude Certified Developer Foundations: cómo obtuve el certificado"
 description: >-
-  La víspera del examen de **Claude Certified Developer Foundations**, acabé
+  La víspera del examen de Claude Certified Developer Foundations, acabé
   buscando vídeos de gente que ya lo había hecho. Llevaba un mes estudiando y
   sabía explicar qué era MCP o para qué servía un hook. Me quedaba una duda. Si
   me daban un problema concreto y varias soluciones que sonaban bien, ¿sabría
@@ -9,9 +9,8 @@ description: >-
   qué me encontré en el examen.
 author: Marc Pérez Reguero
 pubDate: 2026-12-23
-updatedDate: 2026-12-10
 draft: false
-legacyPath: /2026/12/10/ccdv-f-review
+legacyPath: /2026/12/10/ccdv-f-review/
 category: Build with AI
 kind: article
 language: es
@@ -32,10 +31,6 @@ imageAlt: >-
   tarjetas ilustradas con los conceptos «MCP», «Tool», «Hooks» y «Skills», y una
   taza naranja. Al fondo se ven una planta y varios servidores.
 ---
-# **Claude Certified Developer Foundations: cómo obtuve el certificado**
-
-![](/media/CCDV-F%20Review/ccdvf-portrait.png)
-
 El día antes del examen me puse a buscar vídeos en YouTube de gente que ya se había sacado el certificado. 
 
 Quería ver qué tipo de preguntas saldrían y cómo abordarlas para obtener la certificación. 
@@ -128,7 +123,7 @@ Este pequeño programa ejecuta un agente que utiliza una herramienta para obtene
 
 ![](/media/CCDV-F%20Review/Captura%20de%20pantalla%202026-12-17%20012925.png)
 
-Al recibir la pregunta "*What should I wear in Austin today?* ", el agente identifica que necesita conocer las condiciones meteorológicas de Austin y solicita la ejecución de la herramienta. Una vez recibido el resultado, genera una respuesta recomendando qué ropa ponerse.
+Al recibir la pregunta "*What should I wear in Austin today?*", el agente identifica que necesita conocer las condiciones meteorológicas de Austin y solicita la ejecución de la herramienta. Una vez recibido el resultado, genera una respuesta recomendando qué ropa ponerse.
 
 Con este sencillo ejemplo entendí cómo proporcionar a un modelo de lenguaje acceso a información que no tiene disponible inicialmente.
 

@@ -1,0 +1,738 @@
+{
+  "title": "Claude Certified Developer Foundations: cómo obtuve el certificado",
+  "route": "/2026/12/10/ccdv-f-review/",
+  "segments": [
+    {
+      "source": "Claude Certified Developer Foundations: cómo obtuve el certificado",
+      "en": "How I earned the Claude Certified Developer Foundations certification",
+      "es": "Claude Certified Developer Foundations: cómo obtuve el certificado",
+      "reviewed": false
+    },
+    {
+      "source": "La víspera del examen de Claude Certified Developer Foundations, acabé buscando vídeos de gente que ya lo había hecho. Llevaba un mes estudiando y sabía explicar qué era MCP o para qué servía un hook. Me quedaba una duda. Si me daban un problema concreto y varias soluciones que sonaban bien, ¿sabría cuál elegir? De esa pregunta parte el artículo, donde cuento cómo me preparé y qué me encontré en el examen.",
+      "en": "The night before the Claude Certified Developer Foundations exam, I found myself looking for videos by people who had already taken it. I’d been studying for a month and could explain what MCP was and what a hook did. I still had one question. If I faced a specific problem and several solutions sounded good, would I know which one to choose? That’s where this article begins. I’ll share how I prepared and what I encountered on the exam.",
+      "es": "La víspera del examen de Claude Certified Developer Foundations, acabé buscando vídeos de gente que ya lo había hecho. Llevaba un mes estudiando y sabía explicar qué era MCP o para qué servía un hook. Me quedaba una duda. Si me daban un problema concreto y varias soluciones que sonaban bien, ¿sabría cuál elegir? De esa pregunta parte el artículo, donde cuento cómo me preparé y qué me encontré en el examen.",
+      "reviewed": false
+    },
+    {
+      "source": "Un escritorio de madera iluminado por una lámpara naranja. En el centro, un monitor muestra una sesión de Claude Code con una consulta a GitHub mediante MCP, 24 pruebas superadas y tres agentes trabajando en segundo plano. Junto al teclado hay un cuaderno de estudio para la certificación CCDV-F, cuatro tarjetas ilustradas con los conceptos «MCP», «Tool», «Hooks» y «Skills», y una taza naranja. Al fondo se ven una planta y varios servidores.",
+      "en": "An orange lamp lights a wooden desk. A monitor in the center shows a Claude Code session with a GitHub query via MCP, 24 passing tests and three agents running in the background. Next to the keyboard are a study notebook for the CCDV-F certification, four illustrated cards labeled “MCP,” “Tool,” “Hooks” and “Skills,” and an orange mug. A plant and several servers are visible in the background.",
+      "es": "Un escritorio de madera iluminado por una lámpara naranja. En el centro, un monitor muestra una sesión de Claude Code con una consulta a GitHub mediante MCP, 24 pruebas superadas y tres agentes trabajando en segundo plano. Junto al teclado hay un cuaderno de estudio para la certificación CCDV-F, cuatro tarjetas ilustradas con los conceptos «MCP», «Tool», «Hooks» y «Skills», y una taza naranja. Al fondo se ven una planta y varios servidores.",
+      "reviewed": false
+    },
+    {
+      "source": "El curso de preparación",
+      "en": "The prep course",
+      "es": "El curso de preparación",
+      "reviewed": false
+    },
+    {
+      "source": "Formación básica",
+      "en": "Core courses",
+      "es": "Formación básica",
+      "reviewed": false
+    },
+    {
+      "source": "Formación especializada",
+      "en": "Specialized courses",
+      "es": "Formación especializada",
+      "reviewed": false
+    },
+    {
+      "source": "¿Qué aprendí durante la preparación?",
+      "en": "What did I learn while preparing?",
+      "es": "¿Qué aprendí durante la preparación?",
+      "reviewed": false
+    },
+    {
+      "source": "Capacidades y limitaciones de la inteligencia artificial",
+      "en": "What AI can and can’t do",
+      "es": "Capacidades y limitaciones de la inteligencia artificial",
+      "reviewed": false
+    },
+    {
+      "source": "Elección del modelo y uso de Claude Code",
+      "en": "Choosing a model and using Claude Code",
+      "es": "Elección del modelo y uso de Claude Code",
+      "reviewed": false
+    },
+    {
+      "source": "Creación de agentes y herramientas",
+      "en": "Building agents and tools",
+      "es": "Creación de agentes y herramientas",
+      "reviewed": false
+    },
+    {
+      "source": "Tools, hooks, MCP, skills y subagentes",
+      "en": "Tools, hooks, MCP, skills and subagents",
+      "es": "Tools, hooks, MCP, skills y subagentes",
+      "reviewed": false
+    },
+    {
+      "source": "Lo que me aportó la formación",
+      "en": "What I took away from the training",
+      "es": "Lo que me aportó la formación",
+      "reviewed": false
+    },
+    {
+      "source": "Cómo preparé el examen",
+      "en": "How I prepared for the exam",
+      "es": "Cómo preparé el examen",
+      "reviewed": false
+    },
+    {
+      "source": "Recomendaciones",
+      "en": "My advice",
+      "es": "Recomendaciones",
+      "reviewed": false
+    },
+    {
+      "source": "¿Merece la pena?",
+      "en": "Is it worth it?",
+      "es": "¿Merece la pena?",
+      "reviewed": false
+    },
+    {
+      "source": "El día antes del examen me puse a buscar vídeos en YouTube de gente que ya se había sacado el certificado.",
+      "en": "The day before the exam, I started looking on YouTube for videos by people who had already earned the certification.",
+      "es": "El día antes del examen me puse a buscar vídeos en YouTube de gente que ya se había sacado el certificado.",
+      "reviewed": false
+    },
+    {
+      "source": "Quería ver qué tipo de preguntas saldrían y cómo abordarlas para obtener la certificación.",
+      "en": "I wanted to see what kinds of questions to expect and how to approach them.",
+      "es": "Quería ver qué tipo de preguntas saldrían y cómo abordarlas para obtener la certificación.",
+      "reviewed": false
+    },
+    {
+      "source": "Lo que me encontré al día siguiente coincidía con lo que había visto en los vídeos. Preguntas basadas en escenarios específicos en los que se plantea un problema concreto y en las que debes elegir la solución entre diferentes alternativas que, a simple vista, pueden parecer viables.",
+      "en": "What I saw the next day matched the videos. Each question described a particular scenario and asked me to solve a specific problem. At first glance, several answers could seem plausible.",
+      "es": "Lo que me encontré al día siguiente coincidía con lo que había visto en los vídeos. Preguntas basadas en escenarios específicos en los que se plantea un problema concreto y en las que debes elegir la solución entre diferentes alternativas que, a simple vista, pueden parecer viables.",
+      "reviewed": false
+    },
+    {
+      "source": "La estrategia que utilicé en los casos menos claros fue escoger la respuesta por eliminación y hacer una revisión al final por si era necesario rectificar.",
+      "en": "When the answer wasn’t clear, I used the process of elimination. At the end, I went back over those questions to see if I needed to change any answers.",
+      "es": "La estrategia que utilicé en los casos menos claros fue escoger la respuesta por eliminación y hacer una revisión al final por si era necesario rectificar.",
+      "reviewed": false
+    },
+    {
+      "source": "Al acabar, recibí el resultado:",
+      "en": "When I finished, I got my results.",
+      "es": "Al acabar, recibí el resultado:",
+      "reviewed": false
+    },
+    {
+      "source": "Después de dos semanas de preparación, obtuve la insignia de Claude Certified Developer Foundations de Anthropic.",
+      "en": "After two weeks of preparation, I earned the Claude Certified Developer Foundations badge from Anthropic.",
+      "es": "Después de dos semanas de preparación, obtuve la insignia de Claude Certified Developer Foundations de Anthropic.",
+      "reviewed": false
+    },
+    {
+      "source": "En este artículo explico cómo me preparé para el examen, qué aprendí durante el proceso y qué recursos me resultaron útiles para obtener el certificado.",
+      "en": "In this article, I’ll explain how I prepared for the exam, what I learned along the way and which resources helped me earn the certification.",
+      "es": "En este artículo explico cómo me preparé para el examen, qué aprendí durante el proceso y qué recursos me resultaron útiles para obtener el certificado.",
+      "reviewed": false
+    },
+    {
+      "source": "¿En qué consiste la certificación?",
+      "en": "What does the certification cover?",
+      "es": "¿En qué consiste la certificación?",
+      "reviewed": false
+    },
+    {
+      "source": "La certificación está orientada a desarrolladores que quieren acreditar sus conocimientos y habilidades para crear aplicaciones y agentes de inteligencia artificial utilizando la API de Claude, Claude Code, herramientas personalizadas y servidores MCP.",
+      "en": "The certification is for developers who want to demonstrate their ability to build AI applications and agents using the Claude API, Claude Code, custom tools and MCP servers.",
+      "es": "La certificación está orientada a desarrolladores que quieren acreditar sus conocimientos y habilidades para crear aplicaciones y agentes de inteligencia artificial utilizando la API de Claude, Claude Code, herramientas personalizadas y servidores MCP.",
+      "reviewed": false
+    },
+    {
+      "source": "En mi caso, estas fueron las características del examen y la preparación:",
+      "en": "Here’s what the exam and my preparation looked like.",
+      "es": "En mi caso, estas fueron las características del examen y la preparación:",
+      "reviewed": false
+    },
+    {
+      "source": "Certificación",
+      "en": "Certification",
+      "es": "Certificación",
+      "reviewed": false
+    },
+    {
+      "source": "Claude Certified Developer - Foundations",
+      "en": "Claude Certified Developer - Foundations",
+      "es": "Claude Certified Developer - Foundations",
+      "reviewed": false
+    },
+    {
+      "source": "Entidad",
+      "en": "Issued by",
+      "es": "Entidad",
+      "reviewed": false
+    },
+    {
+      "source": "Anthropic",
+      "en": "Anthropic",
+      "es": "Anthropic",
+      "reviewed": false
+    },
+    {
+      "source": "Tiempo de preparación",
+      "en": "Preparation time",
+      "es": "Tiempo de preparación",
+      "reviewed": false
+    },
+    {
+      "source": "2 semanas",
+      "en": "2 weeks",
+      "es": "2 semanas",
+      "reviewed": false
+    },
+    {
+      "source": "Módulos de formación",
+      "en": "Training modules",
+      "es": "Módulos de formación",
+      "reviewed": false
+    },
+    {
+      "source": "Número de preguntas",
+      "en": "Number of questions",
+      "es": "Número de preguntas",
+      "reviewed": false
+    },
+    {
+      "source": "Duración del examen",
+      "en": "Exam length",
+      "es": "Duración del examen",
+      "reviewed": false
+    },
+    {
+      "source": "2 horas",
+      "en": "2 hours",
+      "es": "2 horas",
+      "reviewed": false
+    },
+    {
+      "source": "Tipo de preguntas",
+      "en": "Question format",
+      "es": "Tipo de preguntas",
+      "reviewed": false
+    },
+    {
+      "source": "Escenarios prácticos con respuestas de elección múltiple",
+      "en": "Multiple-choice questions based on practical scenarios",
+      "es": "Escenarios prácticos con respuestas de elección múltiple",
+      "reviewed": false
+    },
+    {
+      "source": "Los datos del examen corresponden a la versión que realicé, vigente hasta el 7 de diciembre de 2026.",
+      "en": "These details apply to the version of the exam I took, which was in use through December 7, 2026.",
+      "es": "Los datos del examen corresponden a la versión que realicé, vigente hasta el 7 de diciembre de 2026.",
+      "reviewed": false
+    },
+    {
+      "source": "curso de preparación",
+      "en": "prep course",
+      "es": "curso de preparación",
+      "reviewed": false
+    },
+    {
+      "source": "consta de diez módulos: cuatro básicos (",
+      "en": "has ten modules. Four cover the basics (",
+      "es": "consta de diez módulos: cuatro básicos (",
+      "reviewed": false
+    },
+    {
+      "source": "core",
+      "en": "core",
+      "es": "core",
+      "reviewed": false
+    },
+    {
+      "source": ") y seis especializados (",
+      "en": ") and six focus on specific roles (",
+      "es": ") y seis especializados (",
+      "reviewed": false
+    },
+    {
+      "source": "role courses",
+      "en": "role courses",
+      "es": "role courses",
+      "reviewed": false
+    },
+    {
+      "source": "En los primeros, lo que me llevó más tiempo fue realizar los ejercicios propuestos al final de cada módulo. Estos me permitieron poner en práctica los conceptos teóricos y comprobar las capacidades y limitaciones de los modelos de inteligencia artificial.",
+      "en": "In the first four modules, I spent most of my time on the exercises at the end of each one. They let me put the theory into practice and see what AI models could and couldn’t do.",
+      "es": "En los primeros, lo que me llevó más tiempo fue realizar los ejercicios propuestos al final de cada módulo. Estos me permitieron poner en práctica los conceptos teóricos y comprobar las capacidades y limitaciones de los modelos de inteligencia artificial.",
+      "reviewed": false
+    },
+    {
+      "source": "Los seis módulos restantes tienen un carácter más técnico. En ellos aprendí a utilizar herramientas y funcionalidades específicas como",
+      "en": "The remaining six modules are more technical. I learned to use specific tools and features such as",
+      "es": "Los seis módulos restantes tienen un carácter más técnico. En ellos aprendí a utilizar herramientas y funcionalidades específicas como",
+      "reviewed": false
+    },
+    {
+      "source": "hooks",
+      "en": "hooks",
+      "es": "hooks",
+      "reviewed": false
+    },
+    {
+      "source": ", MCP,",
+      "en": ", MCP,",
+      "es": ", MCP,",
+      "reviewed": false
+    },
+    {
+      "source": "tools",
+      "en": "tools",
+      "es": "tools",
+      "reviewed": false
+    },
+    {
+      "source": "y subagentes.",
+      "en": "and subagents.",
+      "es": "y subagentes.",
+      "reviewed": false
+    },
+    {
+      "source": "Cabe decir que todos los contenidos están en inglés.",
+      "en": "All the course material is in English.",
+      "es": "Cabe decir que todos los contenidos están en inglés.",
+      "reviewed": false
+    },
+    {
+      "source": "AI Capabilities and Limitations",
+      "en": "AI Capabilities and Limitations",
+      "es": "AI Capabilities and Limitations",
+      "reviewed": false
+    },
+    {
+      "source": "AI Fluency for Builders",
+      "en": "AI Fluency for Builders",
+      "es": "AI Fluency for Builders",
+      "reviewed": false
+    },
+    {
+      "source": "Claude Platform and Model Foundations",
+      "en": "Claude Platform and Model Foundations",
+      "es": "Claude Platform and Model Foundations",
+      "reviewed": false
+    },
+    {
+      "source": "Choosing the right Claude model",
+      "en": "Choosing the right Claude model",
+      "es": "Choosing the right Claude model",
+      "reviewed": false
+    },
+    {
+      "source": "Claude Platform 101",
+      "en": "Claude Platform 101",
+      "es": "Claude Platform 101",
+      "reviewed": false
+    },
+    {
+      "source": "Claude Code 101",
+      "en": "Claude Code 101",
+      "es": "Claude Code 101",
+      "reviewed": false
+    },
+    {
+      "source": "Claude Code in action",
+      "en": "Claude Code in action",
+      "es": "Claude Code in action",
+      "reviewed": false
+    },
+    {
+      "source": "Introduction to Model Context Protocol",
+      "en": "Introduction to Model Context Protocol",
+      "es": "Introduction to Model Context Protocol",
+      "reviewed": false
+    },
+    {
+      "source": "Introduction to agent skills",
+      "en": "Introduction to agent skills",
+      "es": "Introduction to agent skills",
+      "reviewed": false
+    },
+    {
+      "source": "Introduction to subagents",
+      "en": "Introduction to subagents",
+      "es": "Introduction to subagents",
+      "reviewed": false
+    },
+    {
+      "source": "En el primer módulo, los ejercicios son pequeños experimentos con la ayuda de Claude, como, por ejemplo, preguntarle qué tipo de fallos puede producir la inteligencia artificial generativa utilizando tareas personales como base de análisis:",
+      "en": "The exercises in the first module are small experiments with Claude. For example, I asked it to use tasks from my own life to explore the kinds of mistakes generative AI can make.",
+      "es": "En el primer módulo, los ejercicios son pequeños experimentos con la ayuda de Claude, como, por ejemplo, preguntarle qué tipo de fallos puede producir la inteligencia artificial generativa utilizando tareas personales como base de análisis:",
+      "reviewed": false
+    },
+    {
+      "source": "Los cursos básicos me ayudaron a entender mejor la naturaleza no determinista de los modelos de IA y a identificar cómo alinear los resultados con mi intención.",
+      "en": "The core courses helped me understand why AI models can produce different answers to the same question and how to get results that better reflect what I’m trying to do.",
+      "es": "Los cursos básicos me ayudaron a entender mejor la naturaleza no determinista de los modelos de IA y a identificar cómo alinear los resultados con mi intención.",
+      "reviewed": false
+    },
+    {
+      "source": "Para ello es necesario saber comunicar lo que se necesita, evaluar críticamente los resultados, decidir qué tareas delegar y orientar el proceso hacia el objetivo deseado.",
+      "en": "That means explaining what you need, evaluating the results critically, deciding which tasks to delegate and steering the process toward your goal.",
+      "es": "Para ello es necesario saber comunicar lo que se necesita, evaluar críticamente los resultados, decidir qué tareas delegar y orientar el proceso hacia el objetivo deseado.",
+      "reviewed": false
+    },
+    {
+      "source": "Durante la preparación también utilicé ChatGPT para crear, a partir de unas especificaciones que había definido previamente,",
+      "en": "While preparing, I also gave ChatGPT a set of specifications I’d written and used it to build",
+      "es": "Durante la preparación también utilicé ChatGPT para crear, a partir de unas especificaciones que había definido previamente,",
+      "reviewed": false
+    },
+    {
+      "source": ", una aplicación web en la que el personal médico registra los tiempos estimados de espera de su clínica para que los pacientes puedan consultarlos.",
+      "en": ", a web app where clinic staff enter estimated wait times so patients can check them.",
+      "es": ", una aplicación web en la que el personal médico registra los tiempos estimados de espera de su clínica para que los pacientes puedan consultarlos.",
+      "reviewed": false
+    },
+    {
+      "source": "Durante los siguientes módulos, repasé conceptos que ya conocía, como la predicción de tokens, la ventana de contexto o las alucinaciones.",
+      "en": "In the next few modules, I revisited concepts I was already familiar with, including token prediction, context windows and hallucinations.",
+      "es": "Durante los siguientes módulos, repasé conceptos que ya conocía, como la predicción de tokens, la ventana de contexto o las alucinaciones.",
+      "reviewed": false
+    },
+    {
+      "source": "Asimismo, el curso me ayudó a entender qué modelo escoger según la complejidad de la tarea, teniendo en cuenta factores como el coste, la velocidad de respuesta y la capacidad de razonamiento.",
+      "en": "The course also helped me choose a model based on the complexity of the task, weighing factors such as cost, response time and reasoning ability.",
+      "es": "Asimismo, el curso me ayudó a entender qué modelo escoger según la complejidad de la tarea, teniendo en cuenta factores como el coste, la velocidad de respuesta y la capacidad de razonamiento.",
+      "reviewed": false
+    },
+    {
+      "source": "También conocí los diferentes modos de permisos de Claude Code y cuándo utilizar cada uno de ellos, en función del grado de autonomía que queramos conceder al agente.",
+      "en": "I learned about the different permission modes in Claude Code and when to use each one, depending on how much autonomy we want to give the agent.",
+      "es": "También conocí los diferentes modos de permisos de Claude Code y cuándo utilizar cada uno de ellos, en función del grado de autonomía que queramos conceder al agente.",
+      "reviewed": false
+    },
+    {
+      "source": "Una forma sencilla de entender un agente es pensar en un modelo de lenguaje que, dentro de un bucle de ejecución, puede decidir qué acciones realizar, utilizar herramientas y evaluar los resultados obtenidos hasta alcanzar un objetivo o una condición de finalización.",
+      "en": "One way to think of an agent is as a language model running in a loop. It can decide what to do, use tools and evaluate the results until it reaches its goal or meets a stopping condition.",
+      "es": "Una forma sencilla de entender un agente es pensar en un modelo de lenguaje que, dentro de un bucle de ejecución, puede decidir qué acciones realizar, utilizar herramientas y evaluar los resultados obtenidos hasta alcanzar un objetivo o una condición de finalización.",
+      "reviewed": false
+    },
+    {
+      "source": "Este pequeño programa ejecuta un agente que utiliza una herramienta para obtener información meteorológica.",
+      "en": "This short program runs an agent that uses a tool to check the weather.",
+      "es": "Este pequeño programa ejecuta un agente que utiliza una herramienta para obtener información meteorológica.",
+      "reviewed": false
+    },
+    {
+      "source": "Al recibir la pregunta \"",
+      "en": "When asked “",
+      "es": "Al recibir la pregunta \"",
+      "reviewed": false
+    },
+    {
+      "source": "What should I wear in Austin today?",
+      "en": "What should I wear in Austin today?",
+      "es": "What should I wear in Austin today?",
+      "reviewed": false
+    },
+    {
+      "source": "\", el agente identifica que necesita conocer las condiciones meteorológicas de Austin y solicita la ejecución de la herramienta. Una vez recibido el resultado, genera una respuesta recomendando qué ropa ponerse.",
+      "en": "” the agent realizes it needs to know the weather in Austin and requests a tool call. Once it gets the result, it recommends what to wear.",
+      "es": "\", el agente identifica que necesita conocer las condiciones meteorológicas de Austin y solicita la ejecución de la herramienta. Una vez recibido el resultado, genera una respuesta recomendando qué ropa ponerse.",
+      "reviewed": false
+    },
+    {
+      "source": "Con este sencillo ejemplo entendí cómo proporcionar a un modelo de lenguaje acceso a información que no tiene disponible inicialmente.",
+      "en": "This simple example helped me understand how to give a language model access to information it doesn’t have at the outset.",
+      "es": "Con este sencillo ejemplo entendí cómo proporcionar a un modelo de lenguaje acceso a información que no tiene disponible inicialmente.",
+      "reviewed": false
+    },
+    {
+      "source": "Uno de los aspectos que me resultó más interesante de la formación fue entender cómo se relacionan las herramientas que tenemos a nuestra disposición y saber distinguir cuándo es conveniente utilizarlas o combinar su uso.",
+      "en": "One of the most interesting parts of the training was learning how the available tools fit together, when to use each one and when to combine them.",
+      "es": "Uno de los aspectos que me resultó más interesante de la formación fue entender cómo se relacionan las herramientas que tenemos a nuestra disposición y saber distinguir cuándo es conveniente utilizarlas o combinar su uso.",
+      "reviewed": false
+    },
+    {
+      "source": "Herramienta",
+      "en": "Tool",
+      "es": "Herramienta",
+      "reviewed": false
+    },
+    {
+      "source": "Utilidad",
+      "en": "What it does",
+      "es": "Utilidad",
+      "reviewed": false
+    },
+    {
+      "source": "Permiten al modelo llamar a funciones para realizar acciones u obtener información.",
+      "en": "Let the model call functions to take actions or retrieve information.",
+      "es": "Permiten al modelo llamar a funciones para realizar acciones u obtener información.",
+      "reviewed": false
+    },
+    {
+      "source": "Hooks",
+      "en": "Hooks",
+      "es": "Hooks",
+      "reviewed": false
+    },
+    {
+      "source": "Permiten ejecutar acciones o validaciones cuando se producen determinados eventos.",
+      "en": "Run actions or checks when specific events occur.",
+      "es": "Permiten ejecutar acciones o validaciones cuando se producen determinados eventos.",
+      "reviewed": false
+    },
+    {
+      "source": "MCP",
+      "en": "MCP",
+      "es": "MCP",
+      "reviewed": false
+    },
+    {
+      "source": "Facilita la conexión de aplicaciones de IA con herramientas, recursos y fuentes de información mediante un protocolo estándar.",
+      "en": "Provides a standard protocol for connecting AI applications to tools, resources and data sources.",
+      "es": "Facilita la conexión de aplicaciones de IA con herramientas, recursos y fuentes de información mediante un protocolo estándar.",
+      "reviewed": false
+    },
+    {
+      "source": "Skills",
+      "en": "Skills",
+      "es": "Skills",
+      "reviewed": false
+    },
+    {
+      "source": "Permiten encapsular instrucciones, conocimientos y recursos reutilizables para realizar tareas específicas.",
+      "en": "Package reusable instructions, knowledge and resources for specific tasks.",
+      "es": "Permiten encapsular instrucciones, conocimientos y recursos reutilizables para realizar tareas específicas.",
+      "reviewed": false
+    },
+    {
+      "source": "Subagentes",
+      "en": "Subagents",
+      "es": "Subagentes",
+      "reviewed": false
+    },
+    {
+      "source": "Permiten delegar tareas en agentes especializados que trabajan con su propio contexto.",
+      "en": "Let you delegate tasks to specialized agents that work with their own context.",
+      "es": "Permiten delegar tareas en agentes especializados que trabajan con su propio contexto.",
+      "reviewed": false
+    },
+    {
+      "source": "Personalmente, encuentro especialmente interesante el uso de",
+      "en": "I’m particularly interested in using",
+      "es": "Personalmente, encuentro especialmente interesante el uso de",
+      "reviewed": false
+    },
+    {
+      "source": "para establecer determinados controles sobre el comportamiento de los agentes.",
+      "en": "to control certain aspects of an agent’s behavior.",
+      "es": "para establecer determinados controles sobre el comportamiento de los agentes.",
+      "reviewed": false
+    },
+    {
+      "source": "Por ejemplo, si queremos impedir que un agente modifique determinados archivos de un proyecto, podemos indicárselo mediante instrucciones. También podemos configurar un",
+      "en": "For instance, if we want to keep an agent from modifying certain project files, we can tell it to leave those files alone. We can also set up a",
+      "es": "Por ejemplo, si queremos impedir que un agente modifique determinados archivos de un proyecto, podemos indicárselo mediante instrucciones. También podemos configurar un",
+      "reviewed": false
+    },
+    {
+      "source": "hook",
+      "en": "hook",
+      "es": "hook",
+      "reviewed": false
+    },
+    {
+      "source": "que compruebe qué archivo intenta modificar y bloquee la operación si no está permitida.",
+      "en": "that checks which file the agent is trying to change and blocks the operation if it isn’t allowed.",
+      "es": "que compruebe qué archivo intenta modificar y bloquee la operación si no está permitida.",
+      "reviewed": false
+    },
+    {
+      "source": "De esta manera, podemos aplicar determinadas restricciones sin depender exclusivamente de que el modelo siga las instrucciones proporcionadas.",
+      "en": "This lets us enforce restrictions without relying entirely on the model to follow instructions.",
+      "es": "De esta manera, podemos aplicar determinadas restricciones sin depender exclusivamente de que el modelo siga las instrucciones proporcionadas.",
+      "reviewed": false
+    },
+    {
+      "source": "Otro aspecto interesante fue conocer el funcionamiento del Model Context Protocol (MCP), tanto desde el punto de vista del cliente como del servidor, y entender el flujo de ejecución que se produce cuando un modelo solicita el uso de una herramienta.",
+      "en": "I also enjoyed learning how the Model Context Protocol (MCP) works on both the client and server sides, and following what happens when a model requests a tool call.",
+      "es": "Otro aspecto interesante fue conocer el funcionamiento del Model Context Protocol (MCP), tanto desde el punto de vista del cliente como del servidor, y entender el flujo de ejecución que se produce cuando un modelo solicita el uso de una herramienta.",
+      "reviewed": false
+    },
+    {
+      "source": "Esto permite distinguir qué decisiones toma el modelo, qué operaciones realiza la aplicación y dónde se ejecuta realmente cada una de ellas.",
+      "en": "It helped me distinguish which decisions the model makes, which operations the application performs and where each one actually runs.",
+      "es": "Esto permite distinguir qué decisiones toma el modelo, qué operaciones realiza la aplicación y dónde se ejecuta realmente cada una de ellas.",
+      "reviewed": false
+    },
+    {
+      "source": "Fuente:",
+      "en": "From the",
+      "es": "Fuente:",
+      "reviewed": false
+    },
+    {
+      "source": "Anthropic Partner Academy",
+      "en": "Anthropic Partner Academy",
+      "es": "Anthropic Partner Academy",
+      "reviewed": false
+    },
+    {
+      "source": "Además de los conocimientos técnicos adquiridos, uno de los aspectos que más valoro de la formación es haber desarrollado un mayor criterio para decidir cuándo merece la pena incorporar inteligencia artificial a una aplicación.",
+      "en": "Beyond the technical skills, one thing I value most about the training is the better judgment it gave me about when to add AI to an application.",
+      "es": "Además de los conocimientos técnicos adquiridos, uno de los aspectos que más valoro de la formación es haber desarrollado un mayor criterio para decidir cuándo merece la pena incorporar inteligencia artificial a una aplicación.",
+      "reviewed": false
+    },
+    {
+      "source": "Si una tarea se puede resolver mediante un conjunto de reglas previamente definidas, probablemente sea suficiente implementar una función convencional.",
+      "en": "If a set of predefined rules can solve a task, a conventional function will probably do the job.",
+      "es": "Si una tarea se puede resolver mediante un conjunto de reglas previamente definidas, probablemente sea suficiente implementar una función convencional.",
+      "reviewed": false
+    },
+    {
+      "source": "Si necesitamos interpretar información no estructurada, como el contenido de un documento, puede ser suficiente realizar una llamada a un modelo de lenguaje.",
+      "en": "If we need to interpret unstructured information, such as the contents of a document, a single call to a language model might be enough.",
+      "es": "Si necesitamos interpretar información no estructurada, como el contenido de un documento, puede ser suficiente realizar una llamada a un modelo de lenguaje.",
+      "reviewed": false
+    },
+    {
+      "source": "En cambio, si necesitamos que el modelo decida qué acciones realizar, qué herramientas utilizar y cómo proceder en función de los resultados obtenidos, puede tener sentido implementar un agente.",
+      "en": "If the model needs to decide what actions to take, which tools to use and what to do next based on the results, it may make sense to build an agent.",
+      "es": "En cambio, si necesitamos que el modelo decida qué acciones realizar, qué herramientas utilizar y cómo proceder en función de los resultados obtenidos, puede tener sentido implementar un agente.",
+      "reviewed": false
+    },
+    {
+      "source": "Creo que saber distinguir estos escenarios es especialmente importante para evitar añadir complejidad y costes innecesarios a una aplicación.",
+      "en": "I think recognizing these differences is especially important if we want to avoid unnecessary complexity and cost in an application.",
+      "es": "Creo que saber distinguir estos escenarios es especialmente importante para evitar añadir complejidad y costes innecesarios a una aplicación.",
+      "reviewed": false
+    },
+    {
+      "source": "En mi caso, fui completando los módulos del curso a lo largo de dos semanas, tiempo que me resultó suficiente para la preparación.",
+      "en": "I worked through the course modules over two weeks. That gave me enough time to prepare.",
+      "es": "En mi caso, fui completando los módulos del curso a lo largo de dos semanas, tiempo que me resultó suficiente para la preparación.",
+      "reviewed": false
+    },
+    {
+      "source": "Al acabar, realicé diferentes pruebas que encontré en la web, como las de",
+      "en": "Once I’d finished, I tried several practice tests I found online, including the ones from",
+      "es": "Al acabar, realicé diferentes pruebas que encontré en la web, como las de",
+      "reviewed": false
+    },
+    {
+      "source": "Preporato",
+      "en": "Preporato",
+      "es": "Preporato",
+      "reviewed": false
+    },
+    {
+      "source": "También encontré un",
+      "en": "I also found a",
+      "es": "También encontré un",
+      "reviewed": false
+    },
+    {
+      "source": "examen de práctica",
+      "en": "practice exam",
+      "es": "examen de práctica",
+      "reviewed": false
+    },
+    {
+      "source": "generado con Claude por un creador de contenido, que me permitió simular el examen de forma bastante realista.",
+      "en": "that a content creator had put together using Claude. It gave me a fairly realistic idea of the exam experience.",
+      "es": "generado con Claude por un creador de contenido, que me permitió simular el examen de forma bastante realista.",
+      "reviewed": false
+    },
+    {
+      "source": "Enlace al vídeo de origen:",
+      "en": "Watch the original video,",
+      "es": "Enlace al vídeo de origen:",
+      "reviewed": false
+    },
+    {
+      "source": "I Passed the Claude Certified Developer Exam (Free Mock Tests)",
+      "en": "I Passed the Claude Certified Developer Exam (Free Mock Tests)",
+      "es": "I Passed the Claude Certified Developer Exam (Free Mock Tests)",
+      "reviewed": false
+    },
+    {
+      "source": "Gracias a este simulacro pude comprobar que disponía de tiempo suficiente para responder y revisar las 53 preguntas del examen en dos horas.",
+      "en": "That practice run showed me I had enough time to answer all 53 questions and review my answers within two hours.",
+      "es": "Gracias a este simulacro pude comprobar que disponía de tiempo suficiente para responder y revisar las 53 preguntas del examen en dos horas.",
+      "reviewed": false
+    },
+    {
+      "source": "Si tuviera que dar un consejo a alguien que esté preparando la certificación, le recomendaría dedicar tiempo a los ejercicios prácticos y aprovechar algún proyecto en el que ya esté trabajando para aplicar los conceptos del curso.",
+      "en": "If I could give one piece of advice to someone preparing for the certification, it would be to make time for the hands-on exercises and apply what you learn to a project you’re already working on.",
+      "es": "Si tuviera que dar un consejo a alguien que esté preparando la certificación, le recomendaría dedicar tiempo a los ejercicios prácticos y aprovechar algún proyecto en el que ya esté trabajando para aplicar los conceptos del curso.",
+      "reviewed": false
+    },
+    {
+      "source": "No hace falta desarrollar una aplicación completa. Una consulta, una herramienta y un par de situaciones en las que algo pueda salir mal pueden ser suficientes para entender qué decisiones hay que tomar para que la aplicación se comporte como esperamos.",
+      "en": "You don’t need to build a whole application. One query, one tool and a couple of scenarios where something could go wrong can be enough to understand which decisions will help the application behave as expected.",
+      "es": "No hace falta desarrollar una aplicación completa. Una consulta, una herramienta y un par de situaciones en las que algo pueda salir mal pueden ser suficientes para entender qué decisiones hay que tomar para que la aplicación se comporte como esperamos.",
+      "reviewed": false
+    },
+    {
+      "source": "En mi caso, los ejercicios de los primeros módulos me llevaron más tiempo del que había previsto, pero me alegro de haberlo dedicado a experimentar con los modelos y comprobar sus limitaciones.",
+      "en": "The exercises in the first few modules took longer than I’d planned, but I’m glad I spent that time experimenting with the models and testing their limits.",
+      "es": "En mi caso, los ejercicios de los primeros módulos me llevaron más tiempo del que había previsto, pero me alegro de haberlo dedicado a experimentar con los modelos y comprobar sus limitaciones.",
+      "reviewed": false
+    },
+    {
+      "source": "También recomendaría realizar algún simulacro antes del examen para familiarizarse con el tipo de preguntas y detectar qué conceptos conviene repasar.",
+      "en": "I’d also recommend taking a practice exam to get familiar with the question format and spot any concepts you need to revisit.",
+      "es": "También recomendaría realizar algún simulacro antes del examen para familiarizarse con el tipo de preguntas y detectar qué conceptos conviene repasar.",
+      "reviewed": false
+    },
+    {
+      "source": "Si tienes la oportunidad de presentarte a la certificación de Claude Certified Developer Foundations, mi recomendación es que lo hagas.",
+      "en": "If you have the chance to take the Claude Certified Developer Foundations exam, I’d recommend going for it.",
+      "es": "Si tienes la oportunidad de presentarte a la certificación de Claude Certified Developer Foundations, mi recomendación es que lo hagas.",
+      "reviewed": false
+    },
+    {
+      "source": "En mi caso, la preparación me ha permitido ampliar los conocimientos que tenía sobre inteligencia artificial generativa y adquirir competencias técnicas que puedo aplicar directamente en mis proyectos de desarrollo de software.",
+      "en": "Preparing for it helped me deepen my understanding of generative AI and develop technical skills I can put to work directly in my software projects.",
+      "es": "En mi caso, la preparación me ha permitido ampliar los conocimientos que tenía sobre inteligencia artificial generativa y adquirir competencias técnicas que puedo aplicar directamente en mis proyectos de desarrollo de software.",
+      "reviewed": false
+    },
+    {
+      "source": "La certificación me pareció una buena introducción al desarrollo con agentes. En un contexto en el que cada vez es más habitual delegar tareas a la inteligencia artificial, es especialmente importante conocer sus capacidades y limitaciones, saber qué tareas podemos delegar, qué mecanismos de control debemos implementar y cómo evaluar los resultados obtenidos.",
+      "en": "I found the certification a good introduction to building software with agents. As we delegate more tasks to AI, we need to understand its capabilities and limits, decide which tasks to hand over, put the right controls in place and know how to evaluate the results.",
+      "es": "La certificación me pareció una buena introducción al desarrollo con agentes. En un contexto en el que cada vez es más habitual delegar tareas a la inteligencia artificial, es especialmente importante conocer sus capacidades y limitaciones, saber qué tareas podemos delegar, qué mecanismos de control debemos implementar y cómo evaluar los resultados obtenidos.",
+      "reviewed": false
+    },
+    {
+      "source": "Una de las conclusiones que extraigo después de realizar el examen es que conocer las herramientas disponibles es solo una parte del aprendizaje. Lo que realmente se pone a prueba es la capacidad de identificar el origen de un problema, valorar las diferentes alternativas y escoger la solución más adecuada para cada situación.",
+      "en": "One thing I took away from the exam is that knowing the available tools is only part of the learning process. The exam tests whether you can identify the source of a problem, weigh the alternatives and choose the best solution for the situation.",
+      "es": "Una de las conclusiones que extraigo después de realizar el examen es que conocer las herramientas disponibles es solo una parte del aprendizaje. Lo que realmente se pone a prueba es la capacidad de identificar el origen de un problema, valorar las diferentes alternativas y escoger la solución más adecuada para cada situación.",
+      "reviewed": false
+    },
+    {
+      "source": "Este enfoque me parece acertado, ya que a medida que la IA se encarga de más tareas de implementación, el criterio de los desarrolladores adquiere mayor importancia a la hora de decidir qué responsabilidades delegar en cada agente y cómo configurar su entorno. Eso incluye darle acceso únicamente a las herramientas y recursos que necesita para realizar su tarea.",
+      "en": "That approach makes sense to me. As AI takes on more implementation work, developers need to exercise greater judgment when deciding which responsibilities to give each agent and how to configure its environment. That includes giving agents access only to the tools and resources they need for the task.",
+      "es": "Este enfoque me parece acertado, ya que a medida que la IA se encarga de más tareas de implementación, el criterio de los desarrolladores adquiere mayor importancia a la hora de decidir qué responsabilidades delegar en cada agente y cómo configurar su entorno. Eso incluye darle acceso únicamente a las herramientas y recursos que necesita para realizar su tarea.",
+      "reviewed": false
+    },
+    {
+      "source": "Al fin y al cabo, delegar la implementación de una solución no implica delegar la responsabilidad sobre su funcionamiento.",
+      "en": "In the end, even when you delegate the implementation of a solution, you’re still responsible for how it works.",
+      "es": "Al fin y al cabo, delegar la implementación de una solución no implica delegar la responsabilidad sobre su funcionamiento.",
+      "reviewed": false
+    },
+    {
+      "source": "Claude Code",
+      "en": "Claude Code",
+      "es": "Claude Code",
+      "reviewed": false
+    },
+    {
+      "source": "Agentes de IA",
+      "en": "AI agents",
+      "es": "Agentes de IA",
+      "reviewed": false
+    }
+  ]
+}
