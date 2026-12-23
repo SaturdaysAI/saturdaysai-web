@@ -8,7 +8,7 @@ description: >-
   cuál elegir? De esa pregunta parte el artículo, donde cuento cómo me preparé y
   qué me encontré en el examen.
 author: Marc Pérez Reguero
-pubDate: 2026-12-18
+pubDate: 2026-12-23
 updatedDate: 2026-12-10
 draft: false
 legacyPath: /2026/12/10/ccdv-f-review
