@@ -32,7 +32,11 @@
     "sanitize-html": "^2.17.0"
   },
   "devDependencies": {
+    "@anylang/bergamot-wasm": "0.0.3",
     "@astrojs/check": "0.9.12",
+    "@langle/mt-en-es": "2026.1125.0",
+    "@langle/mt-es-en": "2026.1125.0",
+    "@langle/mt-pt-en": "2026.1206.0",
     "@types/sanitize-html": "^2.16.0",
     "cheerio": "^1.2.0",
     "prettier": "3.9.10",

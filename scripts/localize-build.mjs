@@ -7,11 +7,26 @@ import { indexablePath } from '../src/lib/seo.mjs';
 import overrides from '../src/i18n/overrides.json' with { type: 'json' };
 import editorialReviews from '../src/i18n/editorial-reviews.json' with { type: 'json' };
 import { applyEditorialNotice } from './lib/editorial-review.mjs';
+import { inlineTranslations, translateArticles } from './lib/article-translations.mjs';
 
 const base = (process.env.BASE_PATH || '/').replace(/\/$/, '');
 const origin = (process.env.SITE_URL || 'https://saturdays.ai').replace(/\/$/, '');
 const catalog = await readCatalog();
 const files = await htmlFiles('dist');
+const automatic = await translateArticles(files, catalog);
+const automaticSegments = automatic.reduce((sum, doc) => sum + doc.segments.length, 0);
+await fs.mkdir('artifacts/publication', { recursive: true });
+await fs.writeFile(
+  'artifacts/publication/automatic-translations.json',
+  JSON.stringify(
+    { articles: automatic.length, segments: automaticSegments, documents: automatic },
+    null,
+    2,
+  ),
+);
+console.log(
+  `Automatic article translations: ${automaticSegments} segments across ${automatic.length} articles.`,
+);
 const routeFor = (file) =>
   '/' +
   path
@@ -63,7 +78,10 @@ for (const file of files) {
   translationContext = route;
   for (const language of ['es', 'en']) {
     const $ = load(original, { scriptingEnabled: false });
-    visitStrings($, (source, replace) => replace(translate(source, language)));
+    const inline = automatic.length ? await inlineTranslations($, catalog, language) : null;
+    visitStrings($, (source, replace, node) =>
+      replace(inline?.get(node) ?? translate(source, language)),
+    );
     if (language === 'es') $('[data-hero-pronoun]').remove();
     if (language === 'es')
       $('[data-community-heading]').html(
@@ -205,6 +223,7 @@ await fs.writeFile(
     {
       pages: report.length,
       segments: catalog.size,
+      automaticSegments,
       missing: [...missing.keys()],
       routes: report,
       missingDetails: [...missing].map(([source, locations]) => ({

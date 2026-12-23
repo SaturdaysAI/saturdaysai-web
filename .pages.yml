@@ -78,9 +78,8 @@ content:
         label: Publication date
         type: date
         required: true
-        description: Future dates stay hidden until a successful deployment after this
-          date. Scheduled articles are checked daily, with Draft disabled and
-          translations complete. Dates are evaluated in UTC.
+        description: Future articles stay hidden until their publication date in UTC.
+          GitHub checks scheduled articles daily and translates them when due.
         options:
           format: yyyy-MM-dd
           time: false
@@ -97,9 +96,9 @@ content:
         label: Draft
         type: boolean
         default: true
-        description: Keep enabled until reviewed. Turning Draft off starts publication,
-          which finishes only after GitHub Actions validates the images and both
-          languages. Draft files remain visible in this public GitHub repository.
+        description: Keep enabled while writing. Turn off and save to publish in
+          Spanish and English automatically on or after the publication date.
+          Draft files remain visible in this public GitHub repository.
       - name: legacyPath
         label: Permanent URL path
         type: string
@@ -129,6 +128,8 @@ content:
         label: Article language
         type: select
         default: es
+        description: Choose the language you wrote in (es for Spanish, en for English,
+          pt for Portuguese). GitHub Actions generates the Spanish and English editions.
         options:
           values:
             - es

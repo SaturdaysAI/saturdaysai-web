@@ -6,6 +6,7 @@ import YAML from 'yaml';
 import { isPublished } from '../src/lib/content-rules.mjs';
 import * as schemas from '../src/lib/content-schemas.mjs';
 import { readCatalog, localizedText } from './lib/localization.mjs';
+import { fillArticleText } from './lib/article-translations.mjs';
 import overrides from '../src/i18n/overrides.json' with { type: 'json' };
 const translations = await readCatalog();
 const localized = (text, language) =>
@@ -136,6 +137,7 @@ for (const collection of ['posts', 'pages']) {
       YAML.parse(text.match(/^---\r?\n([\s\S]*?)\r?\n---/)?.[1] || ''),
     );
     if (data.draft || (collection === 'posts' && !isPublished(data))) continue;
+    if (collection === 'posts') await fillArticleText(translations, data.language, [data.title]);
     if (data.legacyPath && data.title) {
       manifest[data.legacyPath] = await card({
         ...data,

@@ -42,9 +42,9 @@ The repository connection was tested on 24 October 2026 by creating and saving *
 2. Choose **Articles & projects**, then **Add an entry**. New entries default to **Draft**.
 3. Fill in title, summary, author, date, topic, language and permanent URL path, for example `/2026/10/24/my-story/`.
 4. Upload a cover image and write in the visual editor. Save while Draft is enabled to keep writing.
-5. After review, disable Draft and save. GitHub Actions validates and publishes the site.
+5. Choose the language of the original, disable Draft and save. GitHub Actions translates new and edited articles and publishes the Spanish and English editions together.
 
-Keep existing permanent paths unchanged when rescheduling. The build adds a missing trailing slash. GitHub Actions checks for scheduled posts daily at 00:17 UTC. New copy needs both translations before deployment. See the [publishing guide](docs/CMS-PUBLISHING.md). Draft files are visible in the public GitHub repository, although excluded from the website. Keep confidential material elsewhere. This workflow does not enforce a second person's approval.
+Keep existing permanent paths unchanged when rescheduling. The build adds a missing trailing slash. GitHub Actions checks for scheduled posts daily at 00:17 UTC and translates them when due. See the [publishing guide](docs/CMS-PUBLISHING.md). Draft files are visible in the public GitHub repository, although excluded from the website. Keep confidential material elsewhere. This workflow does not enforce a second person's approval.
 
 Other editable collections cover imported pages, the homepage, city profiles and learning paths. Imported city/section bodies are archived content; their presentation is controlled by shared templates. Use the existing city collection to update city profiles. Changing a page's `kind` can change whether its shared template renders it.
 
@@ -68,7 +68,7 @@ Imported HTML is sanitized before Markdown conversion and again at rendering. Or
 
 The website has static English and Spanish versions and a remembered light/dark preference. Spanish retains the original routes; English lives below `/en/`. The first visit uses the browser's preferred supported language. The brand motto remains unchanged.
 
-Translations are editable in the Pages CMS **English & Spanish translations** collection. See [languages, themes and publishing](docs/LANGUAGES-AND-THEMES.md) before adding or changing copy. `npm run build` localizes the complete Astro output using committed catalogs. `npm run verify` checks translation coverage, reciprocal language links and both versions. Missing translations block a new deployment, while the previous successful site stays online.
+The build fills missing article translations locally with pinned language models. Existing editorial translations in the Pages CMS **English & Spanish translations** collection take priority. Other site copy still needs a bilingual catalog entry. See [languages, themes and publishing](docs/LANGUAGES-AND-THEMES.md) for optional corrections. `npm run verify` checks translation coverage, reciprocal language links and both versions. If verification fails, the previous successful site stays online.
 
 Use `npm run build` and `npm run preview` for a complete bilingual local preview. `astro dev` is the source/design preview.
 

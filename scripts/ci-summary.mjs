@@ -1,6 +1,7 @@
 import fs from 'node:fs/promises';
 const read = async (file) => JSON.parse(await fs.readFile(file, 'utf8').catch(() => 'null'));
 const content = await read('artifacts/publication/content.json');
+const automatic = await read('artifacts/publication/automatic-translations.json');
 const coverage = await read('artifacts/bilingual-theme/coverage.json');
 const md = (value) =>
   String(value).replace(
@@ -37,12 +38,19 @@ if (content) {
   for (const issue of content.warnings)
     lines.push(`- Aviso en ${md(issue.file)}: ${md(issue.message)}`);
 }
+if (automatic) {
+  lines.push(
+    '',
+    `Traducción automática de artículos: ${automatic.segments} segmentos en ${automatic.articles} artículos. El detalle está en **automatic-translations.json**.`,
+    '',
+  );
+}
 if (coverage?.missing?.length) {
   lines.push(
     '',
     `## Traducciones pendientes: ${coverage.missing.length}`,
     '',
-    'Hay texto editorial nuevo. Preparar y revisar el catálogo en español e inglés antes de volver a desplegar.',
+    'Estos textos siguen sin traducción después de procesar los artículos. Revisa las rutas y el catálogo bilingüe.',
     '',
   );
   for (const item of (coverage.missingDetails || []).slice(0, 20))

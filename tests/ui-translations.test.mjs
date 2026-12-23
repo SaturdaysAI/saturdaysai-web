@@ -3,6 +3,19 @@ import assert from 'node:assert/strict';
 import { load } from 'cheerio';
 import { localizedText, visitStrings } from '../scripts/lib/localization.mjs';
 import { uiTranslation } from '../scripts/lib/ui-translations.mjs';
+import overrides from '../src/i18n/overrides.json' with { type: 'json' };
+
+test('Portuguese articles reuse the standard copy controls and related-story headings', () => {
+  for (const [source, es, en] of [
+    ['Copiar ligação', 'Copiar enlace', 'Copy link'],
+    ['Ligação copiada.', 'Enlace copiado.', 'Link copied.'],
+    ['CONTINUE A EXPLORAR', 'SIGUE EXPLORANDO', 'KEEP EXPLORING'],
+    ['Mais ideias da comunidade.', 'Más ideas de la comunidad.', 'More ideas from the community.'],
+  ]) {
+    assert.equal(localizedText(new Map(), overrides, source, 'en'), en);
+    assert.equal(localizedText(new Map(), overrides, source, 'es'), es);
+  }
+});
 
 test('publishing and withdrawing articles changes counts without new translation entries', () => {
   for (const n of [0, 1, 163, 164, 9999]) {

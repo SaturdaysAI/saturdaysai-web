@@ -36,7 +36,7 @@ export const attributes = [
 ];
 
 // Translate text only. URLs, attributes that drive filtering, code, IDs and media stay intact.
-export function visitStrings($, visit) {
+export function visitStrings($, visit, root = $('body')[0]) {
   function walk(node) {
     if (node.type === 'text') {
       const source = normalize(node.data);
@@ -47,9 +47,13 @@ export function visitStrings($, visit) {
         /^[A-Za-z]\w*[a-z][A-Z]\w*$/.test(source)
       )
         return;
-      visit(source, (translated) => {
-        node.data = node.data.replace(/\S[\s\S]*\S|\S/, () => translated);
-      });
+      visit(
+        source,
+        (translated) => {
+          node.data = node.data.replace(/\S[\s\S]*\S|\S/, () => translated);
+        },
+        node,
+      );
     } else {
       if (node.type !== 'root' && $(node).is(excluded)) return;
       if (node.attribs)
@@ -61,7 +65,7 @@ export function visitStrings($, visit) {
       for (const child of node.children || []) walk(child);
     }
   }
-  walk($('body')[0]);
+  walk(root);
   $('title').each((_, el) => {
     const source = normalize($(el).text()).replace(/ \| Saturdays\.AI$/, '');
     visit(source, (translated) => $(el).text(translated + ' | Saturdays.AI'));
@@ -130,7 +134,7 @@ export async function readCatalog() {
   return catalog;
 }
 
-export async function collectTranslations() {
+export async function collectTranslations(suggest = () => undefined) {
   const catalog = await readCatalog();
   const files = await htmlFiles('dist');
   files.sort((a, b) =>
@@ -163,7 +167,9 @@ export async function collectTranslations() {
       if (uiTranslation(source, 'en') !== undefined) return;
       const id = key(source);
       if (!catalog.has(id)) {
-        const segment = { source, en: '', es: '', reviewed: false };
+        const en = suggest(source, 'en') ?? '';
+        const es = suggest(source, 'es') ?? '';
+        const segment = { source, en, es, reviewed: false };
         doc.segments.push(segment);
         catalog.set(id, segment);
         added++;
